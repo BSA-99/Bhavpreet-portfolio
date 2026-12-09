@@ -9,10 +9,21 @@ const projects = [
   {
     status: "Complete",
     year: "2026",
+    title: "CloudGuard — AI Agent for Azure Governance",
+    description:
+      "An LLM-powered agent that audits Azure governance using read-only Resource Graph queries, RAG over Microsoft documentation and LLM tool calling, then drafts change requests behind a human approval gate. 86.9% pass rate across 99 evaluation runs, with zero hallucinated resource IDs.",
+    tags: ["Python", "LLM Tool Calling", "RAG", "Azure Resource Graph", "Docker", "Kubernetes"],
+    imageLabel: "CloudGuard screenshot",
+    accent: "blue" as const,
+    githubUrl: "https://github.com/BSA-99/cloudguard",
+  },
+  {
+    status: "Complete",
+    year: "2026",
     title: "AI Fraud Detection and Transaction Monitoring Engine",
     description:
-      "An end-to-end fraud detection system combining a trained XGBoost model with a hybrid rules engine, served through a FastAPI backend and containerized with Docker.",
-    tags: ["Python", "XGBoost", "FastAPI", "Docker"],
+      "Combines an XGBoost classifier with automated velocity rules to approve, review or block card transactions, served through a FastAPI REST API with a Streamlit dashboard on Azure Container Apps. Cut false positives from 1,542 to 16 at 84.7% recall.",
+    tags: ["Python", "XGBoost", "FastAPI", "Streamlit", "Docker"],
     imageLabel: "Fraud dashboard screenshot",
     image: "/images/fraud-dashboard.png",
     imagePosition: "15% 20%",
@@ -24,12 +35,25 @@ const projects = [
     year: "2025",
     title: "GlossBERT Word Sense Disambiguation",
     description:
-      "A word sense disambiguation model built on GlossBERT, using contextual embeddings to resolve ambiguous word meanings against dictionary definitions.",
+      "A word sense disambiguation model built on GlossBERT, using contextual embeddings to resolve ambiguous word meanings against dictionary definitions — 70% accuracy on SemEval 2007, up from 49% for plain BERT.",
     tags: ["NLP", "BERT", "PyTorch"],
     imageLabel: "GlossBERT demo screenshot",
     image: "/images/glossbert-demo.png",
     accent: "blue" as const,
     githubUrl: "https://github.com/BSA-99/word-sense-disambiguation",
+  },
+  {
+    status: "Live",
+    year: "2026",
+    title: "Portfolio Website",
+    description:
+      "This site — a responsive developer portfolio built with component-based React and Next.js, animated with Framer Motion and deployed on Vercel.",
+    tags: ["React", "Next.js", "TypeScript", "Tailwind CSS", "Framer Motion"],
+    imageLabel: "Portfolio home page screenshot",
+    image: "/images/portfolio-home.png",
+    imagePosition: "50% 0%",
+    accent: "orange" as const,
+    githubUrl: "https://github.com/BSA-99/Bhavpreet-portfolio",
   },
 ];
 
@@ -59,8 +83,8 @@ export default function Projects() {
             Things I&apos;ve shipped.
           </h2>
           <p className="font-body text-lead text-muted">
-            Built end to end: designed, trained or developed, and deployed as
-            something that actually runs.
+            AI agents, machine learning services and web applications —
+            designed, built, tested and deployed end to end.
           </p>
         </header>
 

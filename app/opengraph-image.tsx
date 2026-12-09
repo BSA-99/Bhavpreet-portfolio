@@ -2,7 +2,7 @@ import { ImageResponse } from "next/og";
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 
-export const alt = "Bhavpreet Singh Arneja — Cloud and AI infrastructure";
+export const alt = "Bhavpreet Singh Arneja — Software & AI Engineer";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -129,7 +129,7 @@ export default async function Image() {
                   color: "#475569",
                 }}
               >
-                Open to new-grad roles
+                Open to full-time roles
               </div>
             </div>
 
@@ -181,8 +181,8 @@ export default async function Image() {
                 maxWidth: 620,
               }}
             >
-              Cloud and AI infrastructure. Fourth-year CS Co-op building
-              Azure automation and ML systems that ship.
+              Software &amp; AI Engineer. Building AI agents, automation
+              and cloud-native software.
             </div>
 
             <div
@@ -198,8 +198,8 @@ export default async function Image() {
                 color: "#475569",
               }}
             >
-              <div style={{ display: "flex" }}>3 co-op terms</div>
-              <div style={{ display: "flex" }}>Azure · Python · Next.js</div>
+              <div style={{ display: "flex" }}>12 months at Sobeys</div>
+              <div style={{ display: "flex" }}>Python · React · Azure</div>
               <div style={{ display: "flex" }}>Nova Scotia, Canada</div>
             </div>
           </div>

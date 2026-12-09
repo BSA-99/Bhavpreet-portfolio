@@ -8,6 +8,13 @@ const nextConfig: NextConfig = {
   turbopack: {
     root: __dirname,
   },
+
+  async redirects() {
+    return [
+      { source: "/work/it-ops-transformation-student", destination: "/#work", permanent: true },
+      { source: "/resume.pdf", destination: "/Bhavpreet_Singh_Arneja_Resume.pdf", permanent: false },
+    ];
+  },
 };
 
 export default nextConfig;

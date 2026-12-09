@@ -2,8 +2,8 @@ import Image from "next/image";
 import DotField from "@/components/DotField";
 
 const facts = [
-  { label: "EXPERIENCE", value: "3 co-op terms, Sobeys" },
-  { label: "FOCUS", value: "Cloud · Data · AI" },
+  { label: "EXPERIENCE", value: "12 months, Sobeys" },
+  { label: "FOCUS", value: "Software · AI · Cloud" },
   { label: "AVAILABLE", value: "January 2027" },
 ];
 
@@ -62,27 +62,28 @@ export default function About() {
             </p>
 
             <h2 className="about-heading mb-6 font-display font-bold">
-              Enterprise cloud experience, and projects I built end to end.
+              Enterprise experience, and AI software I build end to end.
             </h2>
 
             <p className="about-body mb-4 font-body">
-              I spent three co-op terms on the Cloud Centre of Excellence team
-              at Sobeys, one of Canada&apos;s largest grocery retailers, working
-              on governance and automation across a large Azure estate —
-              identity and access management, policy enforcement, Databricks
-              provisioning, and cleaning up infrastructure across an estate of
-              10 subscriptions, at a scale where nothing can be done by hand.
+              I am a Computer Science student at St. Francis Xavier University,
+              completing a Bachelor of Science with an Advanced Major in
+              Computer Science (Co-op) and a Minor in Mathematics in December
+              2026. I have completed three co-op terms at Sobeys, gaining 12
+              months of enterprise technology experience in Azure cloud
+              engineering, infrastructure automation, identity integration,
+              CI/CD pipelines and cloud governance.
             </p>
             <p className="about-body mb-4 font-body">
-              Outside of work I build machine learning systems the whole way
-              through — training the model, wrapping it in a FastAPI service,
-              containerizing it with Docker, and deploying it to the cloud so
-              it runs as a real endpoint rather than a script on my laptop.
+              Beyond work, I build end-to-end software involving Generative AI,
+              machine learning, REST APIs and modern web technologies —
+              including an LLM-powered AI agent for Azure governance and an
+              AI-powered fraud detection and transaction monitoring
+              application.
             </p>
             <p className="about-body mb-9 font-body">
-              I&apos;m graduating in December 2026 and looking for a new-grad
-              role in cloud, backend, data, or ML engineering, starting January
-              2027.
+              I am currently seeking full-time opportunities in software, AI
+              and cloud engineering, starting January 2027.
             </p>
 
             <div className="grid grid-cols-1 gap-6 border-t border-border pt-8 sm:grid-cols-3">

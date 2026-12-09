@@ -6,4 +6,4 @@ export const RESUME_AVAILABLE = true;
 // browser's bare PDF viewer.
 export const RESUME_HREF = "/resume";
 // The file itself, for the download/open actions on that page.
-export const RESUME_PDF_HREF = "/resume.pdf";
+export const RESUME_PDF_HREF = "/Bhavpreet_Singh_Arneja_Resume.pdf";

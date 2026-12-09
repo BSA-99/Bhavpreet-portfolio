@@ -41,7 +41,7 @@ export default function ResumeView() {
             </Link>
 
             <p className="mt-9 font-body text-label font-medium uppercase text-muted">
-              Résumé
+              Résumé · Updated December 2026
             </p>
 
             <h1 className="mt-4 max-w-[20ch] font-display text-display font-bold text-text">
@@ -57,7 +57,7 @@ export default function ResumeView() {
             <div className="mt-8 flex flex-wrap gap-3">
               <a
                 href={RESUME_PDF_HREF}
-                download
+                download="Bhavpreet_Singh_Arneja_Resume.pdf"
                 className="btn-primary inline-flex items-center gap-2.5 px-7 py-3.5 font-body text-sm font-medium"
               >
                 <Download size={16} strokeWidth={2} />

@@ -3,7 +3,7 @@ import Contact from "@/components/Contact";
 import ResumeView from "@/components/ResumeView";
 
 export const metadata: Metadata = {
-  title: "Résumé — Bhavpreet Singh Arneja",
+  title: "Résumé | Bhavpreet Singh Arneja",
   description: "Bhavpreet Singh Arneja's résumé.",
 };
 

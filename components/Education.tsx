@@ -6,35 +6,47 @@ import { ENTER } from "@/lib/motion";
 
 const degree = [
   { label: "INSTITUTION", value: "St. Francis Xavier University" },
-  { label: "PROGRAM", value: "Bachelor of Science, Computer Science (Co-op)" },
+  { label: "PROGRAM", value: "B.Sc., Advanced Major in Computer Science (Co-op), Minor in Mathematics" },
   { label: "LOCATION", value: "Antigonish, NS" },
-  { label: "GRADUATING", value: "December 2026" },
+  { label: "GRADUATING", value: "December 2026 (expected)" },
 ];
 
 /* Placeholder shape pending the real course list — swap these for the
    actual courses once decided, weighted toward systems, data, and ML
    over intro-level ones. */
 const coursework = [
-  "Data Structures & Algorithms",
-  "Operating Systems",
+  "Artificial Intelligence",
+  "Advanced Data Structures & Algorithms",
   "Database Systems",
-  "Computer Networks",
-  "Machine Learning",
-  "Software Engineering",
-  "Distributed Systems",
-  "Statistics",
+  "Computer & Network Security",
+  "Deep Learning",
+  "Natural Language Processing",
 ];
 
 const involvement = [
   {
-    title: "Science Atlantic Mathematics, Statistics & Computer Science Conference",
+    title: "X Helping Hands — Co-Founder & Project Lead",
     detail:
-      "St. Francis Xavier University, Antigonish, NS — competed in 2023 and 2024, collaborating with post-secondary students from across Atlantic Canada.",
+      "September 2024 – Present. Co-founded a federally incorporated non-profit supporting newcomers, international students and underserved communities in Nova Scotia; secured a $9,000 McKenna Leadership Project Grant.",
+  },
+  {
+    title: "Dean's List (2023, 2024) · StFX National Entrance Scholarship (2022)",
+    detail: "Academic achievements at St. Francis Xavier University.",
+  },
+  {
+    title: "Connecting Math to Our Lives & Communities — Facilitator",
+    detail:
+      "February 2023 – Present. Facilitated STEM learning sessions for Mi'kmaw and African Nova Scotian students aged 4–14.",
   },
   {
     title: "International Collegiate Programming Contest (ICPC), Northeastern North American Regional",
     detail:
       "Université de Moncton, NB — represented StFX, placing 63rd of 93 teams.",
+  },
+  {
+    title: "Science Atlantic Mathematics, Statistics & Computer Science Conference",
+    detail:
+      "St. Francis Xavier University, Antigonish, NS — competed in 2023 and 2024, collaborating with post-secondary students from across Atlantic Canada.",
   },
 ];
 
@@ -104,7 +116,7 @@ export default function Education() {
 
           <motion.div {...rise(0.18)} className="mt-10">
             <h3 className="mb-4 font-body text-label font-medium uppercase text-muted">
-              Involvement
+              Achievements & involvement
             </h3>
             <ul className="flex flex-col gap-5">
               {involvement.map((item) => (

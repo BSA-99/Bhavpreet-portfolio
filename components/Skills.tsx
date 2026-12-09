@@ -18,55 +18,89 @@ type Category = {
    recruiter is scanning for cloud, backend, data, or ML keywords. */
 const categories: Category[] = [
   {
-    title: "Languages",
-    items: ["Python", "TypeScript", "Java", "Kotlin", "SQL", "R"],
+    title: "Generative AI & AI Engineering",
+    items: [
+      "Generative AI",
+      "LLMs",
+      "AI Agents",
+      "Prompt Engineering",
+      "LLM Tool Calling",
+      "RAG",
+      "AI Orchestration",
+      "LLM Evaluation",
+      "Prompt-Injection Testing",
+      "Intelligent Automation",
+    ],
     accent: "blue",
     wash: false,
     span: "lg:col-span-2",
   },
   {
-    title: "Cloud and DevOps",
-    items: [
-      "Azure",
-      "Google Cloud Platform",
-      "Azure Resource Graph",
-      "KQL",
-      "IAM / RBAC",
-      "Azure Policy",
-      "Azure Key Vault",
-      "Entra ID / SCIM",
-      "Docker",
-      "Azure DevOps",
-      "PowerShell",
-    ],
+    title: "Programming Languages",
+    items: ["Python", "TypeScript", "JavaScript", "Java", "Kotlin", "SQL", "KQL", "PowerShell", "Bash"],
     accent: "orange",
     wash: true,
     span: "lg:col-span-2",
   },
   {
-    title: "Data Engineering",
+    title: "Cloud & Identity",
     items: [
-      "Databricks",
-      "Apache Spark / PySpark",
-      "Delta Lake",
+      "Microsoft Azure",
+      "Azure Policy",
+      "Microsoft Entra ID",
+      "Azure Key Vault",
+      "Azure Monitor",
+      "Azure Container Apps",
       "Azure Data Factory",
+      "Azure RBAC",
+      "Azure Databricks",
+      "Google Cloud",
       "BigQuery",
-      "ETL Pipelines",
+      "Workload Identity Federation",
+      "SCIM REST APIs",
     ],
     accent: "blue",
     wash: false,
     span: "lg:col-span-2",
   },
   {
-    title: "Machine Learning and AI",
-    items: ["PyTorch", "TensorFlow / Keras", "XGBoost", "scikit-learn", "FastAPI", "BERT / NLP"],
+    title: "Software, Web & DevOps",
+    items: [
+      "React",
+      "Next.js",
+      "FastAPI",
+      "REST APIs",
+      "Streamlit",
+      "Tailwind CSS",
+      "Azure DevOps",
+      "GitHub Actions",
+      "CI/CD",
+      "Docker",
+      "Kubernetes",
+      "Git / GitHub",
+      "ARM Template Specs",
+      "pytest",
+      "ServiceNow",
+      "Agile",
+    ],
     accent: "orange",
     wash: true,
     span: "lg:col-span-3",
   },
   {
-    title: "Frameworks and Tools",
-    items: ["React / Next.js", "Git / GitHub", "ServiceNow", "Jira / Confluence"],
+    title: "Machine Learning & Data Engineering",
+    items: [
+      "XGBoost",
+      "PyTorch",
+      "TensorFlow / Keras",
+      "scikit-learn",
+      "Pandas",
+      "NumPy",
+      "PySpark",
+      "Databricks",
+      "Delta Lake",
+      "ETL",
+    ],
     accent: "blue",
     wash: false,
     span: "lg:col-span-3",
@@ -92,18 +126,13 @@ type Certification = {
 const certifications: Certification[] = [
   {
     name: "Microsoft Certified: Azure Fundamentals (AZ-900)",
-    issuer: "Microsoft",
+    issuer: "Microsoft · September 2024",
     status: "earned",
   },
   {
     name: "Fortinet Certified Fundamentals in Cybersecurity",
-    issuer: "Fortinet",
+    issuer: "Fortinet · 2025",
     status: "earned",
-  },
-  {
-    name: "AWS Certified AI Practitioner (AIF-C01)",
-    issuer: "Amazon Web Services",
-    status: "in-progress",
   },
 ];
 
@@ -124,7 +153,8 @@ export default function Skills() {
             Skills and Tools
           </h2>
           <p className="font-body text-lead text-muted">
-            Five areas, ordered by how much of my work sits in each.
+            Five areas, from AI engineering to the cloud and data platforms
+            it runs on.
           </p>
         </header>
 

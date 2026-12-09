@@ -60,13 +60,12 @@ export default function WorkSection() {
             02 / Work
           </p>
           <h2 className="mb-5 max-w-[24ch] font-display text-title font-bold">
-            Three co-op terms building and automating enterprise cloud
-            infrastructure.
+            12 months of enterprise technology experience at Sobeys.
           </h2>
           <p className="font-body text-lead text-muted">
-            Azure governance, identity and access management, policy
-            automation, and Databricks provisioning — across three co-op
-            terms on the Cloud Centre of Excellence team at Sobeys.
+            Azure cloud engineering, identity integration, CI/CD, policy
+            automation and infrastructure lifecycle management — across
+            three co-op terms at Sobeys.
           </p>
         </header>
 

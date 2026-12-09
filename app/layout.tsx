@@ -29,13 +29,26 @@ const inter = Inter({
 });
 
 const SITE_URL = "https://bhavpreet-portfolio.vercel.app";
-const TITLE = "Bhavpreet Singh Arneja";
-const DESCRIPTION = "Cloud and AI infrastructure. Portfolio.";
+const TITLE = "Bhavpreet Singh Arneja | Software & AI Engineer";
+const DESCRIPTION =
+  "Computer Science student graduating December 2026 with 12 months of enterprise technology experience at Sobeys. Building AI agents, intelligent automation and cloud-native software using Python, React and Azure.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: TITLE,
   description: DESCRIPTION,
+  keywords: [
+    "Software Engineering",
+    "AI Engineering",
+    "Generative AI",
+    "LLM Agents",
+    "Python",
+    "React",
+    "TypeScript",
+    "Microsoft Azure",
+    "Cloud Engineering",
+    "Intelligent Automation",
+  ],
   openGraph: {
     title: TITLE,
     description: DESCRIPTION,

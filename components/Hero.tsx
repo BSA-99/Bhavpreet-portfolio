@@ -22,7 +22,7 @@ const item: Variants = {
   },
 };
 
-const HEADLINE = "I like building things that solve real problems.";
+const HEADLINE = "Building intelligent software that solves real-world problems.";
 
 /* The headline arrives a word at a time rather than as one block. The
    stagger is tight (35ms) and the travel short — at this size a longer
@@ -39,9 +39,9 @@ const headlineWord: Variants = {
 };
 
 const metaColumns = [
-  "3 co-op terms completed",
-  "Azure · Python · Next.js",
-  "Nova Scotia, Canada · Available January 2027",
+  "Software & AI Engineer",
+  "12 months at Sobeys",
+  "Nova Scotia · Open to relocation",
 ];
 
 /**
@@ -82,7 +82,7 @@ export default function Hero() {
               <span className="availability-ping absolute inline-flex h-full w-full rounded-full bg-accent-2 opacity-70" />
               <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-accent-2" />
             </span>
-            Open to new-grad roles · January 2027
+            Open to full-time roles · January 2027
           </motion.p>
 
           {/* The whole line is still one accessible string — the per-word
@@ -107,11 +107,10 @@ export default function Hero() {
           </motion.h1>
 
           <motion.p variants={item} className="hero-subheadline mx-auto font-body">
-            Fourth-year Computer Science Co-op student at St. Francis Xavier
-            University, graduating December 2026. Three completed co-op terms
-            building Azure governance and automation tooling for enterprise
-            cloud environments, plus machine learning systems I&apos;ve
-            trained, containerized, and deployed myself.
+            Computer Science student graduating December 2026 with 12 months
+            of enterprise technology experience at Sobeys. I build AI-powered
+            applications, intelligent automation and cloud-native software
+            using Python, React, TypeScript and Azure.
           </motion.p>
 
           <motion.div

@@ -2,9 +2,9 @@ import { ArrowUpRight } from "lucide-react";
 import ResumeLink from "@/components/ResumeLink";
 import DotField from "@/components/DotField";
 
-const EMAIL = "x2022fcb@stfx.ca";
+const EMAIL = "bhavpreetsingharneja@gmail.com";
 const GITHUB = "https://github.com/BSA-99";
-const LINKEDIN = "https://www.linkedin.com/in/bhavpreetsingharneja/";
+const LINKEDIN = "https://www.linkedin.com/in/BhavpreetSinghArneja/";
 
 /* Mirrors the nav, minus Contact — the footer is Contact, and a link
    that scrolls you to where you already are is furniture. */
@@ -25,11 +25,11 @@ const elsewhere = [
 /* Not links. The facts a recruiter checks before they check anything
    else, so they sit in the footer rather than only in the About copy. */
 const currently = [
-  "Open to new-grad roles",
-  "3 co-op terms completed, Sobeys",
-  "CS Co-op at StFX, graduating Dec 2026",
-  "Co-founder, X Helping Hands",
-  "Nova Scotia, Canada",
+  "Open to full-time roles, Jan 2027",
+  "12 months at Sobeys, 3 co-op terms",
+  "CS at StFX, graduating Dec 2026",
+  "Co-Founder, X Helping Hands",
+  "Nova Scotia · Open to relocation",
 ];
 
 /* Brand marks, not UI icons — lucide dropped its logo set, and these
@@ -86,8 +86,8 @@ export default function Contact() {
             Ready to build things that hold up in production.
           </h2>
           <p className="mb-9 max-w-[52ch] font-body text-lead text-muted">
-            Open to new-grad roles in cloud, data, and AI. Let&apos;s build
-            something that ships.
+            Open to full-time roles in software, AI and cloud engineering
+            from January 2027.
           </p>
 
           <div className="flex flex-wrap gap-3">
@@ -121,8 +121,8 @@ export default function Contact() {
               </p>
 
               <p className="mt-5 max-w-[34ch] font-body text-copy text-muted">
-                Software engineer building infrastructure, pipelines, and
-                models that run in production.
+                Software &amp; AI Engineer | Cloud &amp; Automation. Building
+                intelligent software that solves real-world problems.
               </p>
 
               <div className="mt-6 flex items-center gap-1">
