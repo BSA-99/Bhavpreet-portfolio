@@ -13,7 +13,8 @@ const projects = [
     description:
       "An LLM-powered agent that audits Azure governance using read-only Resource Graph queries, RAG over Microsoft documentation and LLM tool calling, then drafts change requests behind a human approval gate. 86.9% pass rate across 99 evaluation runs, with zero hallucinated resource IDs.",
     tags: ["Python", "LLM Tool Calling", "RAG", "Azure Resource Graph", "Docker", "Kubernetes"],
-    imageLabel: "CloudGuard screenshot",
+    imageLabel: "CloudGuard architecture diagram",
+    image: "/images/cloudguard-architecture.png",
     accent: "blue" as const,
     githubUrl: "https://github.com/BSA-99/cloudguard",
   },
