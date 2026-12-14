@@ -1,0 +1,18 @@
+{
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "node --check main.js && node --check v3.js && node --check footer.js && test -s resume.pdf",
+  "outputDirectory": ".",
+  "redirects": [
+    {
+      "source": "/resume",
+      "destination": "/resume.pdf",
+      "permanent": false
+    },
+    {
+      "source": "/Bhavpreet_Singh_Arneja_Resume.pdf",
+      "destination": "/resume.pdf",
+      "permanent": false
+    }
+  ]
+}

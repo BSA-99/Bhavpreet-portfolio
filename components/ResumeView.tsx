@@ -49,9 +49,8 @@ export default function ResumeView() {
             </h1>
 
             <p className="mt-5 max-w-[56ch] font-body text-lead text-muted">
-              Everything from the sections above, plus certifications,
-              coursework, and the full project list, laid out as one
-              document.
+              Experience, projects, skills, education and certifications on
+              one page. View it below, or download the PDF.
             </p>
 
             <div className="mt-8 flex flex-wrap gap-3">

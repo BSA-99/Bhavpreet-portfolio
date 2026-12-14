@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import {
   AnimatePresence,
   motion,
@@ -50,6 +51,7 @@ export default function Nav() {
   const [isOpen, setIsOpen] = useState(false);
   const [activeId, setActiveId] = useState<string | null>(null);
   const reduce = useReducedMotion();
+  const pathname = usePathname();
 
   /* Scroll progress as a 0-1 value, which is exactly a scaleX.
      Published from the frame loop in lib/lenis.ts rather than read via
@@ -163,7 +165,8 @@ export default function Nav() {
     sections.forEach((section) => observer.observe(section));
 
     return () => observer.disconnect();
-  }, []);
+    // The nav outlives route changes, so observe each new page's sections.
+  }, [pathname]);
 
   const closeMenu = () => setIsOpen(false);
 
@@ -203,7 +206,9 @@ export default function Nav() {
 
           <ul className="relative z-[2] hidden items-center gap-7 lg:flex">
             {navLinks.map((link) => {
-              const isActive = activeId === sectionId(link.href);
+              // /resume has the footer's #contact, but is none of these sections.
+              const isActive =
+                pathname !== "/resume" && activeId === sectionId(link.href);
               return (
                 <li key={link.href} className="relative">
                   <a

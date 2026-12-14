@@ -1,0 +1,99 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bhavpreet Singh Arneja — Software &amp; AI Engineer</title>
+<meta name="description" content="Software, AI and cloud engineering projects by Bhavpreet Singh Arneja. Based in Nova Scotia and open to full-time work from January 2027.">
+<link rel="icon" href="star.svg"><link rel="preload" href="schibsted-grotesk800.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="v3.css">
+<script defer src="main.js"></script><script defer src="v3.js"></script><link rel="stylesheet" href="footer.css"><script defer src="footer.js"></script></head>
+<body id="top">
+<div class="loader" hidden role="dialog" tabindex="-1" aria-label="Loading portfolio">
+<div class="logo"><i></i>Bhavpreet Singh Arneja</div><button id="skip">Skip</button>
+<div class="pitch"><div>The next <span>problem<b class="cursor" aria-hidden="true">Bhavpreet</b></span> I solve</div><div>could be <span class="yours">yours<b class="cursor" aria-hidden="true">You</b><b class="selection" aria-hidden="true"><u></u><u></u><u></u><u></u><small></small></b></span><em>.</em></div></div>
+<div class="meter" aria-hidden="true">Loading<div><b></b></div><output>0%</output></div></div>
+<header><div class="bar"><a class="logo" href="#top"><i></i>Bhavpreet Singh Arneja</a>
+<nav id="nav"><a href="#work">Work</a><a href="#lab">Playground</a><a href="#experience">Experience</a><a href="#about">About</a><a href="#ai">AI workflow</a><a href="#skills">Skills</a><a href="#beyond">Beyond</a><a href="#education">Education</a><a href="resume.pdf" target="_blank">Résumé</a><a href="#contact">Contact</a></nav>
+<button class="keys" aria-label="Search portfolio" title="Search portfolio">⌘ K</button><button id="menu" aria-controls="nav" aria-expanded="false">Menu</button></div></header>
+<main>
+<section class="hero" aria-label="Introduction">
+<div class="stage">
+<div class="left"><img src="left.png" fetchpriority="high" alt="">
+<a class="paper" href="resume.pdf" aria-label="Open Bhavpreet’s résumé" target="_blank">
+<div class="sheet"><small>Bhavpreet Singh Arneja</small><strong>Software &amp;<br>AI Engineer</strong>
+<p>I build AI tools and automate cloud infrastructure.</p><small>Python, Azure &amp; TypeScript<br>Nova Scotia, Canada</small></div><span class="roller"></span>
+</a></div>
+<img class="right" src="right.webp" fetchpriority="high" alt="">
+<h1 aria-label="Bhavpreet Singh Arneja"><span>Bhavpreet</span> <span>Singh Arneja</span></h1>
+<div class="phone-role">Software &amp; AI Engineer</div>
+<div class="badges"><span class="badge"><i></i>Open to work · Jan 2027</span><span class="badge"><i></i>12 months at Sobeys</span><span class="badge"><i></i>Nova Scotia, Canada</span></div>
+</div></section>
+<section id="work" class="wrap"><div class="heading"><h2>Selected work<span>.</span></h2><div class="filters" aria-label="Filter projects"><button aria-pressed="true">All</button><button aria-pressed="false">AI &amp; ML</button><button aria-pressed="false">Web</button></div></div>
+<div class="projects"></div></section>
+<section id="lab" class="wrap">
+<h2>Engineering playground<span>.</span></h2>
+<p>Try a transaction, investigate a cloud alert or give a word a different meaning.</p>
+<div class="tabs" aria-label="Choose a demonstration"><button aria-pressed="true">Fraud detection</button><button aria-pressed="false">CloudGuard</button><button aria-pressed="false">GlossBERT</button></div>
+<div class="bench">
+<div class="demo"><form id="fraud"><h3>Would this payment go through?</h3>
+<div class="fields"><label>Amount ($)<input name="amount" type="number" value="1250" step=".01" min=".01" required></label><label>Payments in 5 min<input name="qty" type="number" min="1" value="3" required></label>
+<label>Location<select name="place"><option>Unusual</option><option>Familiar</option></select></label><label>Local time<input type="time" name="hour" value="02:30" required></label></div><button class="button">Evaluate transaction</button></form><div class="result" id="risk" aria-live="polite"></div></div>
+<div class="demo" hidden><div><h3>Ask CloudGuard</h3><div id="queries"></div></div><div class="result" id="report" aria-live="polite"></div></div>
+<div class="demo" hidden><div><h3>One word, two meanings.</h3><p>Change the context around “bank” or “bat”.</p><div id="samples"></div><label>Sentence<input id="sentence" maxlength="180" value="I went to the bank to deposit money."></label></div><div class="result" id="sense" aria-live="polite"></div></div>
+<small>Interactive simulations · Sample data and simple browser rules · No live models or cloud access</small></div></section>
+<section id="experience" class="dark"><div class="wrap"><h2>Experience<span>.</span></h2><div class="intro"><h3>Sobeys Inc.</h3><p>Three co-op terms over 12 months in Stellarton, Nova Scotia.</p></div>
+<h3 class="year">A year in numbers</h3><div id="metrics"></div><details open><summary>Cloud Administrator Intern<small>May – Aug 2026</small></summary>
+<ul><li>I traced missing diagnostic logs to a deleted Log Analytics workspace and restored logging for 137 Key Vaults and Network Security Groups.</li><li>I found 1,105 unlocked resource groups across 14 Azure subscriptions using KQL and tested an Azure Policy that adds deletion locks automatically.</li><li>I reconciled Entra ID and Databricks identities through SCIM API updates, bringing outstanding discrepancies to zero.</li><li>I automated disk classification in Python and coordinated the retirement of 479 legacy disks through ServiceNow change reviews without disrupting downstream systems.</li><li>I assessed 1,837 virtual machines across 10 subscriptions with application owners and helped address retiring TLS versions and SFTP configurations.</li></ul></details>
+<details><summary>Cloud &amp; DevOps Intern<small>May – Dec 2025</small></summary>
+<ul><li>I helped move Azure DevOps pipelines from client secrets to workload identity federation, developed four ARM Template Specs and validated deployments.</li><li>I automated Key Vault audits in PowerShell and configured managed identity permissions for Azure Data Factory across four environments.</li><li>I reviewed roughly 770 Logic Apps for configuration and cleanup opportunities and used SQL to investigate 771 TiB of billed BigQuery usage.</li></ul></details></div></section>
+<section class="wrap bio" id="about"><div><h2>About me<span>.</span></h2><h3>I’m Bhavpreet Singh Arneja.</h3><p>At Sobeys, I saw how one missing configuration could leave hundreds of resources without logs. That’s the kind of problem I like working on. I want to understand what broke and build a way to catch it earlier.</p><p>Outside work, I build software that helps people make decisions, from reviewing suspicious transactions to checking cloud infrastructure. I also co-founded X Helping Hands to support newcomers and international students in Nova Scotia.</p><a class="button" href="resume.pdf" download="Bhavpreet_Singh_Arneja_Resume.pdf">Download résumé</a></div><button class="portrait" aria-label="Switch between illustration and photograph of Bhavpreet" aria-pressed="false"><img loading="lazy" src="portrait.png" alt="Screenprint portrait of Bhavpreet Singh Arneja"><img loading="lazy" src="bhavpreet-portrait-feathered.webp" alt=""><small>That’s me!</small></button></section>
+<section class="wrap" id="ai">
+<div class="ai-head"><div><h2>How I use AI</h2><p>When I built CloudGuard, I had to decide how much access an AI agent really needed. Here’s how I split the work.</p></div><small class="key">Me <span>AI</span></small></div>
+<ol class="timeline"><li class="Me" style="--start:0%;--length:30%"><div><small>01 <b>Me</b></small><h3>Define the problem</h3><p>I want to spot gaps in Azure governance without giving an agent permission to change resources.</p></div><div class="track" aria-hidden="true"></div></li><li class="AI" style="--start:22%;--length:29%"><div><small>02 <b>AI</b></small><h3>Explore options</h3><p>I ask AI to suggest edge cases, like a resource ID that looks valid but doesn’t exist.</p></div><div class="track" aria-hidden="true"></div></li><li class="Me" style="--start:39%;--length:26%"><div><small>03 <b>Me</b></small><h3>Set the rules</h3><p>I limit queries to read-only access and require a person to approve any proposed change.</p></div><div class="track" aria-hidden="true"></div></li><li class="AI" style="--start:57%;--length:31%"><div><small>04 <b>AI</b></small><h3>Draft a solution</h3><p>The agent checks Azure Resource Graph, retrieves Microsoft documentation and drafts a change request.</p></div><div class="track" aria-hidden="true"></div></li><li class="Me" style="--start:78%;--length:22%"><div><small>05 <b>Me</b></small><h3>Test the result</h3><p>I check each finding against the source data. For CloudGuard, I ran 33 evaluation cases three times each.</p></div><div class="track" aria-hidden="true"></div></li></ol><div class="axis"><small>Start</small><small>Ship</small></div>
+<div class="limits"><small>Where I draw the line</small><p>AI can draft a change. I check the <mark>evidence</mark>, decide what to <mark>test</mark> and keep <mark>approval</mark> in human hands.</p></div>
+<div class="toolbox"><h3>Tools I use</h3>
+<div><b>ChatGPT</b><span>Break down algorithms and networking concepts, then practise with new examples.</span><small>Learning</small></div>
+<div><b>Claude</b><span>Review wording and turn my design references into a brief for website updates.</span><small>Planning</small></div>
+<div><b>Codex</b><span>Build and test interactions like the character in my footer.</span><small>Development</small></div>
+<div><b>CloudGuard</b><span>Investigate Azure resources and draft change requests with links to the documentation.</span><small>Cloud governance</small></div></div></section>
+<section id="lessons" aria-labelledby="lesson-title"><div class="pin">
+<div class="quotes" aria-hidden="true"><span>“</span><span>”</span></div>
+<div class="fragments" aria-hidden="true"></div>
+<div class="wrap"><div class="heading"><h2 id="lesson-title">Lessons from the build</h2><small aria-hidden="true"><span id="count">01 / 03</span> <span id="hint">Scroll to piece it together</span></small></div>
+<div class="notes">
+<figure><p>It’s easy to trust an answer when it includes a resource ID. I wanted to know whether the ID actually existed. Across 99 CloudGuard evaluation runs, the agent invented zero IDs, even though it passed only 86.9% of the full tests.</p><figcaption><b>Test each claim separately</b>CloudGuard · AI evaluation</figcaption></figure>
+<figure><p>Every false alarm means someone has to review a legitimate payment. Switching from logistic regression to XGBoost cut false positives from 1,542 to 16. I then tuned the threshold to catch 85% of fraud at 84% precision.</p><figcaption><b>Count the cost of a false alarm</b>Fraud detection · Machine learning</figcaption></figure>
+<figure><p>When 137 Azure resources went quiet, they had one thing in common. Their logs were going to a workspace that had been deleted. Finding that shared dependency helped me restore monitoring across Key Vaults and network security groups.</p><figcaption><b>Look for a shared dependency</b>Sobeys · Cloud operations</figcaption></figure>
+</div></div></div></section>
+<section id="skills" class="wrap"><h2>Skills &amp; tools<span>.</span></h2><div id="tools"></div></section>
+<section id="beyond" class="wrap"><h2>Beyond the code<span>.</span></h2>
+<div class="scrap"><div><div id="memories" aria-live="polite" aria-atomic="true">
+<div><small>Antigonish &amp; Pictou · Nova Scotia</small><h3>X Helping Hands</h3><p>Finding your people in a new town can take time. I co-founded X Helping Hands to give newcomers, students and neighbours a place to meet. As project lead, I secured a <strong>$9,000 McKenna Leadership Project Grant</strong>.</p><a class="more" href="https://www.xhelpinghands.com/" target="_blank" rel="noopener">Visit X Helping Hands</a></div>
+<div inert><small>X Helping Hands · Nova Scotia</small><h3>A winter day together</h3><p>A snowy day out gives people who’ve just met something to talk about. That’s what I love about bringing students and neighbours together outside campus. Across our work at X Helping Hands, we’ve reached <strong>over 6,000 people</strong>.</p><a class="more" href="https://www.xhelpinghands.com/" target="_blank" rel="noopener">Explore X Helping Hands</a></div>
+<div inert><small>STEM outreach · Facilitator</small><h3>Making math familiar</h3><p>Through <strong>Connecting Math to Our Lives &amp; Communities</strong>, I led STEM activities for Mi’kmaw and African Nova Scotian students aged 4–14. The challenge was finding ways to explain the same idea to children who were at very different stages of learning.</p></div>
+<div inert><small>StFX · Competitive programming</small><h3>Solving problems as a team</h3><p>I represented StFX at the ICPC Northeastern North American Regional in Moncton. Our team placed <strong>63rd out of 93 teams</strong>. I also competed at Science Atlantic’s Mathematics, Statistics &amp; Computer Science Conference in 2023 and 2024.</p></div>
+</div>
+<div class="turns"><button id="prior">Previous</button><small id="which" aria-live="polite"></small><button id="next">Next</button></div></div>
+<div class="album" aria-label="Community scrapbook">
+<div><img loading="lazy" src="team.webp" alt="A group gathered at X Helping Hands"><b>Community, indoors</b><small>Photo · X Helping Hands</small></div>
+<div><img loading="lazy" src="snow.webp" alt="X Helping Hands group outdoors in the snow"><b>And outdoors!</b><small>Photo · X Helping Hands</small></div>
+<div class="postcard"><strong>∑ + π</strong><b>Connecting Math to Our Lives &amp; Communities</b><p>I facilitated STEM activities for Mi’kmaw and African Nova Scotian students aged 4–14.</p></div>
+<div class="postcard"><strong>{ ICPC }</strong><b>Programming competitions</b><p>I represented StFX in Moncton, placing 63rd of 93 teams at the ICPC regional, and competed at Science Atlantic in 2023 and 2024.</p></div>
+</div></div></section>
+<section class="wrap" id="education"><h2>Education &amp; certifications<span>.</span></h2><div class="school"><div><small>Antigonish, NS · Expected Dec 2026</small><h3 class="stfx"><span>St. Francis Xavier University</span><img src="x-ring.webp" alt="Gold StFX X-Ring" width="54" height="54" loading="lazy"></h3><p>B.Sc. Advanced Major in Computer Science (Co-op)<br>Minor in Mathematics</p><p>Dean’s List 2023 and 2024 · National Entrance Scholarship 2022</p></div><div><small>Microsoft · September 2024</small><h3>Azure Fundamentals (AZ-900)</h3></div></div>
+<details><summary>Selected coursework</summary><p>Artificial intelligence, deep learning, natural language processing, advanced data structures and algorithms, database systems, and network security.</p></details></section>
+<section id="contact" class="wrap">
+<div class="reach">
+<h2><a href="mailto:bhavpreetsingharneja@gmail.com">Let’s talk<span>.</span><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 38L38 10M10 10H38V38" fill="none" stroke="currentColor" stroke-width="3"/></svg></a></h2>
+<p>I’m looking for full-time software, AI and cloud engineering roles starting January 2027. I’m based in Nova Scotia and open to relocation.</p>
+<div><a class="email" href="mailto:bhavpreetsingharneja@gmail.com">bhavpreetsingharneja@gmail.com</a><button id="copy" aria-live="polite">Copy email</button></div>
+</div>
+<div class="directory">
+<div class="paths"><small>Explore</small><a href="#work">Selected work</a><a href="#lab">Playground</a><a href="#experience">Experience</a><a href="#about">About me</a></div>
+<button id="spark" aria-label="Make Spark wink" data-cursor="Say hi">
+<span class="lift" aria-hidden="true"><span class="chrome"><img alt="" loading="lazy" src="spark.webp" draggable="false">
+<span class="gaze"><b></b><b></b></span></span></span>
+</button>
+<div class="paths"><small>Connect</small><div class="social"><a href="https://github.com/BSA-99">GitHub</a><a href="https://www.linkedin.com/in/BhavpreetSinghArneja/">LinkedIn</a><a href="resume.pdf" target="_blank">Résumé</a></div></div>
+</div></section>
+</main><footer>© 2026 Bhavpreet Singh Arneja<button class="keys">Quick links</button><button id="replay">Replay intro</button><a href="#top">Back to top</a></footer>
+<span id="pointer" aria-hidden="true"></span><dialog id="case"><form method="dialog"><button aria-label="Close project">×</button></form><div id="content"></div></dialog>
+<dialog id="palette" aria-label="Quick links"><form method="dialog"><button aria-label="Close search">×</button></form><label>Quick links<input placeholder="Search projects and actions" id="query" type="search" autocomplete="off"></label><div id="choices"></div></dialog>
+<dialog id="resume" aria-label="Résumé preview"><form method="dialog"><button aria-label="Close résumé">×</button></form><a class="more" href="resume.pdf" target="_blank">Open PDF</a> &nbsp; <a class="more" href="resume.pdf" download>Download</a><iframe title="Bhavpreet’s résumé" data-src="resume.pdf"></iframe></dialog></body></html>

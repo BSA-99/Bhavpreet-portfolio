@@ -1,0 +1,42 @@
+#contact{display:block;padding:clamp(32px,4vw,64px) 0 0}
+.reach{position:relative;display:grid;grid-template-columns:54% 35%;align-items:center;padding-bottom:2.4vw;border-bottom:1px solid #bbb}
+.reach h2{margin:0 0 .2em;font-size:clamp(64px,8vw,120px)}
+.reach svg{position:absolute;right:0;top:0;width:8%;border:1px solid;border-radius:50%;padding:1.65%;transition:.36s}
+.reach a:is(:hover,:focus-visible) svg{color:white;background:var(--red);transform:rotate(45deg)}
+#contact p{margin:0;font-size:clamp(15px,1.27vw,19px);grid-column:2;grid-row:1/3}
+.reach .email{font-size:clamp(16px,1.56vw,24px)}
+.reach #copy{display:inline-block;margin-left:16px}
+.directory{display:grid;grid-template-columns:1fr 40% 1fr;background:radial-gradient(ellipse 35% 68% at 50% 55%,#dbe6fa 0%,transparent 100%);padding:clamp(30px,3vw,50px) 0}
+.paths:last-child{justify-self:end;min-width:15%}
+.paths,.paths .social{display:flex;align-items:start;flex-direction:column;gap:0;margin:0}
+.paths small{color:#555;margin-bottom:15px}
+.paths a,.paths .social a{padding:0;margin:6px 0;overflow:hidden;border:none;letter-spacing:-.045em;font:700 clamp(21px,2vw,32px)/1.25 Display}
+.paths a span{display:block;text-shadow:0 1.25em var(--blue);transition:transform .38s cubic-bezier(.22,.72,.2,1)}
+.paths a:is(:hover,:focus-visible) span{transform:translateY(-100%)}
+#spark{position:relative;justify-self:center;width:min(95%,39vh,405px);aspect-ratio:.82;touch-action:pan-y;user-select:none}
+#spark:before{content:"";position:absolute;bottom:-2%;left:22%;width:56%;height:7%;background:radial-gradient(ellipse,#1e283850,transparent 68%);animation:ground 4s ease-in-out infinite}
+.lift,.chrome,.chrome img{width:100%;display:block}
+.lift{animation:levitate 4s ease-in-out infinite}
+.chrome{position:relative;transform:perspective(850px) rotateY(var(--yaw,0deg)) rotateX(var(--pitch,0deg)) rotate(var(--lean,0deg));transition:transform .45s ease-out}
+.chrome img{pointer-events:none}
+.gaze{position:absolute;top:54%;left:34%;width:32%;display:flex;justify-content:space-between;transform:translate(var(--x,0%),var(--y,0%));transition:transform .26s ease-out}
+.gaze b{display:grid;place-items:center;width:39%;aspect-ratio:1.06;border-radius:50%;background:linear-gradient(155deg,#808189,#292d35 55%,#101116);box-shadow:inset 0 1px 3px #0b0d13a8,0 1px 2px #fff9;animation:blinkSpark 5.5s infinite}
+.gaze b:before{content:"";width:64%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 32% 26%,white 0%,#cbddf5 10%,transparent 17%),radial-gradient(circle at 76% 72%,#b1c2e6,transparent 6%),radial-gradient(circle at 40% 24%,#232b40,#030610 59%,black);transform:translate(var(--px,0%),var(--py,0%));transition:transform .13s;box-shadow:0 1px 3px #0009}
+@keyframes blinkSpark{0%,45%,49%,100%{transform:scaleY(1)}47%{transform:scaleY(.06)}}
+@keyframes levitate{50%{transform:translateY(-4%) rotate(-2deg)}}
+@keyframes ground{50%{opacity:.57;transform:scaleX(.77)}}
+#spark.hello b:last-child{animation:none;transform:scaleY(.09)}
+#spark.hello .chrome{transform:translateY(-6%) rotate(10deg) scale(1.04)}
+@media(max-width:760px){
+.reach{display:block;padding-bottom:14px}.reach svg{width:14%;padding:3%}.reach h2{font-size:15vw}
+#contact p{font-size:14px;margin:15px 0 10px}.reach .email{font-size:4.7vw}.reach #copy{display:block;margin:0}
+.directory{grid-template-columns:1fr 1fr;padding:20px 0;background:radial-gradient(ellipse 50% 40% at 50% 30%,#dbe6fa,transparent)}
+#spark{grid-column:1/-1;grid-row:1;width:min(58vw,235px);margin:6px auto 22px}
+.paths:last-child{min-width:34vw}.paths small{margin:0 0 6px}.paths a,.paths .social a{font-size:5vw;line-height:1.25;padding:4px 0;margin:3px 0;text-shadow:none}
+.paths a span{transition:none;text-shadow:none}.paths a:is(:hover,:focus-visible) span{transform:none}
+footer{font-size:11px}footer .keys{margin-left:auto}
+}
+@media(prefers-reduced-motion:reduce){
+#spark *,#spark:before,.paths a span,.reach svg{animation:none!important;transition:none!important}
+#spark.hello .chrome{transform:none}
+}
