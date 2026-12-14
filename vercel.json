@@ -1,8 +1,9 @@
+
 {
   "framework": null,
   "installCommand": "",
-  "buildCommand": "node --check portfolio-v4/main.js && node --check portfolio-v4/v3.js && node --check portfolio-v4/footer.js && test -s portfolio-v4/resume.pdf",
-  "outputDirectory": "portfolio-v4",
+  "buildCommand": "node --check main.js && node --check v3.js && node --check footer.js && test -s resume.pdf",
+  "outputDirectory": ".",
   "redirects": [
     {
       "source": "/resume",
